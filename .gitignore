@@ -1,0 +1,21 @@
+# Auto-generated session files
+*.session
+*.session-journal
+
+# Environment
+.env
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/

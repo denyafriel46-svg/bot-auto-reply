@@ -1,0 +1,35 @@
+{
+    "mode": "userbot",
+    "api_id": "37053639",
+    "api_hash": "549709d3d4e1cc600b48ec4338442d37",
+    "bot_token": "8699558345:AAHkDav43FGlYvIvDjMQgeCA7Aeinihtjds",
+    "phone_number": "+6285809445303",
+    "auto_reply_enabled": true,
+  "default_message": "👑*CARA JOIN VVIP Jagonya_trade*\n\nUntuk kamu yang mau gabung ke class privat,\ntenang aja, tidak ada biaya sama sekali — *100% GRATIS* 👍\n\n📚 Di dalam class nanti kamu bakal belajar:\n• Cara baca market dengan benar\n• Setup entry yang jelas\n• Manajemen risiko biar nggak asal trading\n\n📌 Untuk broker, disarankan pakai yang sama supaya:\n• Setup lebih sinkron\n• Eksekusi lebih mudah diikuti\n• Hasil bisa lebih maksimal\n\n🙌 Intinya, semua sudah disiapkan biar kamu tinggal fokus belajar & eksekusi\n\n🚀 Kalau serius mau berkembang di trading, ini kesempatan yang bisa kamu manfaatkan\n\n━━━━━━━━━━━━━━━\n\n📝 *CARA JOIN*\n\n1️⃣ *DAFTAR AKUN TRADING* 👇\n\n🔗 HFM\nhttps://register.hfmtrade-ind.com/sv/id/new-live-account/?refid=30523489&refid=30523489\n\n🔗 EXNESS\nhttps://one.exnessonelink.com/a/ewqxzz9q6k\n\n⚠️ *PENTING:*\n\nHFM → Kode Mitra: 30523489\nEXNESS → Kode Mitra: ewqxzz9q6k\n\nKenapa harus pakai kode mitra?\n✅ Supaya akun kamu terhubung langsung\n✅ Bisa ikut bimbingan & update signal\n✅ Dapat support penuh selama trading\n\n━━━━━━━━━━━━━━━\n\n🚀 *CARA MUDAH MULAI TRADING*\n\n1️⃣ Daftar akun trading\n2️⃣ Download aplikasi MT4 / MT5\n3️⃣ Login & hubungkan akun\n4️⃣ Deposit sesuai kemampuan\n\n✅ SELESAI — akun siap digunakan!\n\n📩 *Langkah terakhir:*\nKirim screenshot saldo + ID akun MT5 kamu\n\n📲 Kirim ke Telegram:\n@jagonya_trade\n\n🎯 Setelah verifikasi, kamu akan masuk ke\n*GRUP EXCLUSIVE TRADING*",
+  "cooldown_seconds": 300,
+  "reply_to_groups": false,
+  "reply_to_private": true,
+  "excluded_users": [],
+  "keywords": [
+    {
+      "trigger": "harga",
+      "response": "Untuk informasi harga, silakan hubungi admin kami atau kunjungi website kami. Terima kasih! 😊",
+      "match_type": "contains"
+    },
+    {
+      "trigger": "alamat",
+      "response": "Alamat kami ada di bio profil ya. Terima kasih sudah bertanya! 📍",
+      "match_type": "contains"
+    },
+    {
+      "trigger": "hai",
+      "response": "Hai juga! 👋 Terima kasih sudah menghubungi. Saat ini saya sedang sibuk, nanti saya balas ya!",
+      "match_type": "exact"
+    },
+    {
+      "trigger": "halo",
+      "response": "Halo! 👋 Terima kasih sudah menghubungi. Saat ini saya sedang sibuk, nanti saya balas ya!",
+      "match_type": "exact"
+    }
+  ]
+}
